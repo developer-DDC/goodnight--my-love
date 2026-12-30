@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Good Night, My Love 💗</title>
+<style>
+:root{--site-primary:#d94f87;--site-secondary:#48284f;--site-background:#160f2b;--site-on-primary:#ffffff;--site-on-secondary:#ffffff;--site-on-background:#fff4fa;--site-font-body:Arial,Helvetica,sans-serif;--site-font-heading:Georgia,'Times New Roman',serif;--site-heading-scale:1;--site-spacing-scale:1;--site-radius-scale:1;--site-decoration-opacity:1}
+*{box-sizing:border-box}body{margin:0;font-family:var(--site-font-body);background:var(--site-background);color:var(--site-on-background);min-height:100vh;display:grid;place-items:center;overflow-x:hidden}
+#app{width:100%;min-height:100vh;display:grid;place-items:center;padding:24px;background:radial-gradient(ellipse at top,#48284f 0%,#241537 48%,#160f2b 100%);position:relative;overflow:hidden}
+.stars{position:absolute;inset:0;pointer-events:none;opacity:var(--site-decoration-opacity)}.star{position:absolute;color:#ffd6e8;animation:twinkle 2.5s ease-in-out infinite alternate}.star:nth-child(1){top:12%;left:12%;font-size:20px}.star:nth-child(2){top:22%;right:15%;font-size:13px;animation-delay:.7s}.star:nth-child(3){bottom:17%;left:17%;font-size:16px;animation-delay:1.2s}.star:nth-child(4){bottom:22%;right:12%;font-size:22px;animation-delay:.4s}
+.card{width:min(100%,520px);text-align:center;padding:clamp(28px,7vw,54px) clamp(22px,6vw,44px);border:1px solid #ffffff2e;border-radius:calc(28px * var(--site-radius-scale));background:linear-gradient(145deg,#ffffff14,#ffffff08);box-shadow:0 25px 90px #00000045;backdrop-filter:blur(8px);position:relative;z-index:1}
+.moon{font-size:52px;display:block;margin-bottom:8px;filter:drop-shadow(0 0 18px #ffe6a7)}.eyebrow{letter-spacing:4px;text-transform:uppercase;font-size:11px;color:#ffc6dc;margin:0 0 18px}.heart{font-size:38px;display:block;margin:4px 0 16px;animation:heartbeat 1.5s infinite}
+h1{font-family:var(--site-font-heading);font-size:calc(clamp(38px,8vw,58px) * var(--site-heading-scale));font-weight:normal;line-height:1.08;margin:0 0 20px;color:#fff2f8}h1 span{color:#ff9bc4;font-style:italic}
+.message{font-size:16px;line-height:1.85;color:#f7eaf2;margin:0 auto 20px;max-width:390px}.signature{font-family:var(--site-font-heading);font-style:italic;color:#ffb5d2;font-size:20px;margin:22px 0 26px}
+button{border:0;background:var(--site-primary);color:var(--site-on-primary);padding:14px 24px;border-radius:999px;font-size:14px;font-weight:700;letter-spacing:.3px;cursor:pointer;box-shadow:0 8px 25px #d94f8745;transition:transform .2s,filter .2s}button:hover{transform:translateY(-2px);filter:brightness(1.08)}button:focus-visible{outline:3px solid #fff;outline-offset:4px}
+#extra{display:none;margin:22px 0 0;padding:18px;border-radius:16px;background:#ffffff12;color:#ffe8f1;line-height:1.8}#extra.show{display:block;animation:appear .5s ease}.footer{font-size:11px;letter-spacing:2px;text-transform:uppercase;color:#c8b1c8;margin-top:28px}
+@keyframes twinkle{from{opacity:.35;transform:scale(.8)}to{opacity:1;transform:scale(1.15)}}@keyframes heartbeat{0%,100%{transform:scale(1)}15%{transform:scale(1.16)}30%{transform:scale(1)}45%{transform:scale(1.1)}}@keyframes appear{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<main id="app">
+ <div class="stars" aria-hidden="true"><span class="star">✦</span><span class="star">✧</span><span class="star">✦</span><span class="star">✧</span></div>
+ <section class="card" aria-labelledby="title">
+  <span class="moon" aria-hidden="true">🌙</span>
+  <p class="eyebrow">A little note before you sleep</p>
+  <span class="heart" aria-hidden="true">💗</span>
+  <h1 id="title">Good Night,<br><span>My Love</span></h1>
+  <p class="message">As the world gets quiet and the stars begin to shine, I hope you feel how deeply you are loved. May your worries fade, your heart feel peaceful, and your dreams be as beautiful as your smile.</p>
+  <p class="signature">You are my sweetest thought. ♡</p>
+  <button id="surprise" type="button" aria-expanded="false" aria-controls="extra">Open your little love note 💌</button>
+  <div id="extra" role="status">If I could, I would hold you close, kiss your forehead, and remind you that you mean so much to me. Sleep peacefully, my darling. May tomorrow bring you happiness, strength, and a thousand reasons to smile. <br><strong>Sweet dreams, habibi. I love you. 💞</strong></div>
+  <div class="footer">Tonight · Tomorrow · Always</div>
+ </section>
+</main>
+<script>
+const button=document.getElementById('surprise');
+const note=document.getElementById('extra');
+button.addEventListener('click',()=>{const open=note.classList.toggle('show');button.setAttribute('aria-expanded',String(open));button.textContent=open?'Close your love note 💗':'Open your little love note 💌';});
+</script>
+</body>
+</html>
